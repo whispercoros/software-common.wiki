@@ -11,4 +11,8 @@ The [Machine Intelligence Lab (MIL)](http://mil.ufl.edu/) focuses on a few diffe
 
 # Getting involved
 
-The project that is currently active typically depends on which competition date is nearest. A fool proof way to check is to look at the activity on our Github organization, [uf-mil](https://github.com/uf-mil) or simply stop by our lab on the UF main campus in MAEC 126. This wiki contains a lot of information on the lab's practices, policies, and software. The wiki's on each project contain vehicle-specific information. The team lead for each project is usually listed on the wiki home page, so feel free to email them for more information. If you have decided to develop for one of our projects, we recommend checking out the [[Getting Started]] page on this wiki. It will get your machine set up to work with our software stack and refer you to some useful tutorials for the libraries and programs we make use of.
+The project that is currently active typically depends on which competition date is nearest. A fool proof way to check is to look at the activity on our Github organization, [uf-mil](https://github.com/uf-mil) or simply stop by our lab on the UF main campus in MAEC 126.
+
+This wiki contains a lot of information on the lab's practices, policies, and software. The wiki's on each project contain vehicle-specific information. The team lead for each project is usually listed on the wiki home page of that project, so feel free to email them for more information.
+
+If you have decided to develop for one of our projects, we recommend checking out the [[Getting Started]] page on this wiki. It will get your machine set up to work with our software stack and refer you to some useful tutorials for the libraries and programs we make use of.
